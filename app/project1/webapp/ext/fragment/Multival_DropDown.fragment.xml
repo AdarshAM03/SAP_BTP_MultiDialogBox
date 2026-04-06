@@ -1,0 +1,28 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core" xmlns="sap.m">
+    <MultiInput
+        id="issueTypeMultiInput"
+        core:require="{ handler: 'project1/ext/fragment/Multival_DropDown'}"
+        editable="{= ${IsActiveEntity} === false }"
+        showValueHelp="true"
+        valueHelpRequest="handler.onValueHelpRequest"
+        tokenUpdate="handler.onTokenUpdate"
+        modelContextChange="handler.onModelContextChange"> 
+
+        <dependents>
+            <SelectDialog
+                title="Select Issue Types"
+                multiSelect="true"
+                rememberSelections="true"
+                growing="true"
+                growingThreshold="200"
+                contentWidth="50%"
+                items="{/IssueType}"
+                confirm="handler.onValueHelpConfirm"
+                search="handler.onValueHelpSearch">
+
+                <StandardListItem
+                    title="{text}" />    <!-- ✅ No id attribute -->
+            </SelectDialog>
+        </dependents>
+    </MultiInput>
+</core:FragmentDefinition>

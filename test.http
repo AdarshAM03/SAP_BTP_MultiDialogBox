@@ -1,0 +1,7 @@
+POST http://localhost:4004/odata/v4/number-range-plugin/Ranges
+Content-Type: application/json
+
+{
+    "name": "CUSTOMER_RANGE",
+    "value": 1000
+}

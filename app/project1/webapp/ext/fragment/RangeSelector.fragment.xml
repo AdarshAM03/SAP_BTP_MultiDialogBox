@@ -1,0 +1,14 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core" xmlns="sap.m">
+        <ComboBox
+            id="1"
+            width="100%"
+            core:require="{handler: 'project1/ext/fragment/RangeSelector'}"
+            selectedKey="{path: 'filterValues>', type: 'sap.fe.macros.filter.type.Value', formatOptions: { operator: 'project1.ext.fragment.RangeSelector.filterItems' }}"
+        >
+            <items>
+                <core:Item id="_IDGenItem1" key="0" text="A00000001Z"/>
+                <core:Item id="_IDGenItem2" key="1" text="A00000002Z"/>
+                <core:Item id="_IDGenItem3" key="2" text="A00000003Z"/>
+            </items>
+        </ComboBox>
+</core:FragmentDefinition>

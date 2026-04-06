@@ -1,0 +1,14 @@
+<core:FragmentDefinition 
+    xmlns:core="sap.ui.core" 
+    xmlns="sap.m">
+    <VBox id="_IDGenVBox2">
+       <ComboBox id="_IDGenComboBox"
+            width="200px"
+            selectionChange=".handler.onSelectionChange"
+            items="{path: '/ChangeLog'}">
+            <items>
+                <core:Item id="_IDGenItem" key="{ID}" text="{ID}" />
+            </items>
+        </ComboBox>
+    </VBox>
+</core:FragmentDefinition>

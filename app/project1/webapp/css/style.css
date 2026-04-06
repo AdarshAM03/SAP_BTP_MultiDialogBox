@@ -1,0 +1,101 @@
+/* ── 80% zoom (viewport ≥ 1689px) ── */
+@media screen and (min-width: 1689px) and (max-width: 1775px) {
+
+    #project1\:\:BooksObjectPage--fe\:\:FormContainer\:\:GeneratedFacet1\:\:FormElement\:\:DataField\:\:bookidchar {
+        position: relative !important;
+        right: 290px !important;
+    }
+    #project1\:\:BooksObjectPage--fe\:\:FormContainer\:\:GeneratedFacet1\:\:FormElement\:\:DataField\:\:stock {
+        position: relative !important;
+        right: 538px !important;
+    }
+    #project1\:\:BooksObjectPage--fe\:\:FormContainer\:\:GeneratedFacet1\:\:CustomFormElement\:\:CustomeBookid {
+        position: relative !important;
+        right: 540px !important;
+    }
+    #project1\:\:BooksObjectPage--fe\:\:FormContainer\:\:GeneratedFacet1\:\:FormElement\:\:DataField\:\:bookidpad {
+        position: relative !important;
+        left: 789px !important;
+    }
+    #project1\:\:BooksObjectPage--fe\:\:FormContainer\:\:GeneratedFacet1\:\:FormElement\:\:DataField\:\:title {
+        position: relative !important;
+        left: 534px !important;
+    }
+}
+
+/*---*/
+@media screen and (min-width: 1775px) and (max-width: 1929px) {
+
+    #project1\:\:BooksObjectPage--fe\:\:FormContainer\:\:GeneratedFacet1\:\:FormElement\:\:DataField\:\:bookidchar {
+        position: relative !important;
+        right: 290px !important;
+    }
+    #project1\:\:BooksObjectPage--fe\:\:FormContainer\:\:GeneratedFacet1\:\:FormElement\:\:DataField\:\:stock {
+        position: relative !important;
+        right: 538px !important;
+    }
+    #project1\:\:BooksObjectPage--fe\:\:FormContainer\:\:GeneratedFacet1\:\:CustomFormElement\:\:CustomeBookid {
+        position: relative !important;
+        right: 540px !important;
+    }
+    #project1\:\:BooksObjectPage--fe\:\:FormContainer\:\:GeneratedFacet1\:\:FormElement\:\:DataField\:\:bookidpad {
+        position: relative !important;
+        left: 879px !important;
+    }
+    #project1\:\:BooksObjectPage--fe\:\:FormContainer\:\:GeneratedFacet1\:\:FormElement\:\:DataField\:\:title {
+        position: relative !important;
+        left: 574px !important;
+    }
+}
+/*--*/
+/* ── 70% zoom (viewport ≥ 1930px) ── */
+/* offsets scaled × 1.143 relative to 80% values */
+@media screen and (min-width: 1930px) and (max-width: 2250px) {
+
+    #project1\:\:BooksObjectPage--fe\:\:FormContainer\:\:GeneratedFacet1\:\:FormElement\:\:DataField\:\:bookidchar {
+        position: relative !important;
+        right: 332px !important;
+    }
+    #project1\:\:BooksObjectPage--fe\:\:FormContainer\:\:GeneratedFacet1\:\:FormElement\:\:DataField\:\:stock {
+        position: relative !important;
+        right: 615px !important;
+    }
+    #project1\:\:BooksObjectPage--fe\:\:FormContainer\:\:GeneratedFacet1\:\:CustomFormElement\:\:CustomeBookid {
+        position: relative !important;
+        right: 617px !important;
+    }
+    #project1\:\:BooksObjectPage--fe\:\:FormContainer\:\:GeneratedFacet1\:\:FormElement\:\:DataField\:\:bookidpad {
+        position: relative !important;
+        left: 982px !important;
+    }
+    #project1\:\:BooksObjectPage--fe\:\:FormContainer\:\:GeneratedFacet1\:\:FormElement\:\:DataField\:\:title {
+        position: relative !important;
+        left: 610px !important;
+    }
+}
+
+/* ── 60% zoom (viewport ≥ 2251px) ── */
+/* offsets scaled × 1.333 relative to 80% values */
+@media screen and (min-width: 2251px) {
+
+    #project1\:\:BooksObjectPage--fe\:\:FormContainer\:\:GeneratedFacet1\:\:FormElement\:\:DataField\:\:bookidchar {
+        position: relative !important;
+        right: 387px !important;
+    }
+    #project1\:\:BooksObjectPage--fe\:\:FormContainer\:\:GeneratedFacet1\:\:FormElement\:\:DataField\:\:stock {
+        position: relative !important;
+        right: 717px !important;
+    }
+    #project1\:\:BooksObjectPage--fe\:\:FormContainer\:\:GeneratedFacet1\:\:CustomFormElement\:\:CustomeBookid {
+        position: relative !important;
+        right: 720px !important;
+    }
+    #project1\:\:BooksObjectPage--fe\:\:FormContainer\:\:GeneratedFacet1\:\:FormElement\:\:DataField\:\:bookidpad {
+        position: relative !important;
+        left: 1452px !important;
+    }
+    #project1\:\:BooksObjectPage--fe\:\:FormContainer\:\:GeneratedFacet1\:\:FormElement\:\:DataField\:\:title {
+        position: relative !important;
+        left: 932px !important;
+    }
+}

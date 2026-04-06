@@ -1,0 +1,16 @@
+<core:FragmentDefinition 
+    xmlns:core="sap.ui.core" 
+    xmlns="sap.m" 
+    xmlns:mdc="sap.ui.mdc"
+    xmlns:vh="sap.ui.mdc.valuehelp">
+    <VBox id="_IDGenVBox" core:require="{ handler: 'project1/ext/fragment/CustomeBookid' }">
+      
+	<Input
+            id="bookidInput"
+            showValueHelp="true"
+            valueHelpRequest="handler.onOpenConditionDialog"
+            placeholder="Enter Book ID"
+            width="100%" />
+
+    </VBox>
+</core:FragmentDefinition>
